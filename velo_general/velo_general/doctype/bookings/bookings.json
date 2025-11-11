@@ -1,0 +1,175 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-11 13:07:18.206858",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "classes",
+  "slot",
+  "velo_user",
+  "coupon",
+  "user_package",
+  "wallet",
+  "seat_text",
+  "booking_ref",
+  "seat",
+  "order_details",
+  "date",
+  "start_time",
+  "end_time",
+  "type",
+  "status",
+  "waiting",
+  "tax",
+  "amount",
+  "attended",
+  "waiting_clear",
+  "created_at",
+  "updated_at",
+  "deleted_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "classes",
+   "fieldtype": "Data",
+   "label": "Classes"
+  },
+  {
+   "fieldname": "slot",
+   "fieldtype": "Data",
+   "label": "Slot"
+  },
+  {
+   "fieldname": "velo_user",
+   "fieldtype": "Data",
+   "label": "Velo User"
+  },
+  {
+   "fieldname": "coupon",
+   "fieldtype": "Data",
+   "label": "Coupon"
+  },
+  {
+   "fieldname": "user_package",
+   "fieldtype": "Data",
+   "label": "User Package"
+  },
+  {
+   "fieldname": "wallet",
+   "fieldtype": "Data",
+   "label": "Wallet"
+  },
+  {
+   "fieldname": "seat_text",
+   "fieldtype": "Data",
+   "label": "Seat Text"
+  },
+  {
+   "fieldname": "booking_ref",
+   "fieldtype": "Data",
+   "label": "Booking Ref"
+  },
+  {
+   "fieldname": "seat",
+   "fieldtype": "Data",
+   "label": "Seat"
+  },
+  {
+   "fieldname": "order_details",
+   "fieldtype": "Data",
+   "label": "Order Details"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Data",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Data",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "type",
+   "fieldtype": "Data",
+   "label": "Type "
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "label": "Status"
+  },
+  {
+   "fieldname": "waiting",
+   "fieldtype": "Data",
+   "label": "Waiting"
+  },
+  {
+   "fieldname": "tax",
+   "fieldtype": "Data",
+   "label": "Tax"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Data",
+   "label": "Amount"
+  },
+  {
+   "fieldname": "attended",
+   "fieldtype": "Data",
+   "label": "Attended"
+  },
+  {
+   "fieldname": "waiting_clear",
+   "fieldtype": "Data",
+   "label": "Waiting Clear"
+  },
+  {
+   "fieldname": "created_at",
+   "fieldtype": "Data",
+   "label": "Created At"
+  },
+  {
+   "fieldname": "updated_at",
+   "fieldtype": "Data",
+   "label": "Updated At"
+  },
+  {
+   "fieldname": "deleted_at",
+   "fieldtype": "Data",
+   "label": "Deleted At"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-11 16:31:39.910893",
+ "modified_by": "Administrator",
+ "module": "Velo General",
+ "name": "Bookings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

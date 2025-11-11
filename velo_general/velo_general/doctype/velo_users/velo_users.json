@@ -1,0 +1,163 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-11 13:03:48.903022",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "id",
+  "referral_user_id",
+  "referral_code",
+  "first_name",
+  "last_name",
+  "email",
+  "phone",
+  "image",
+  "email_verified_at",
+  "status",
+  "dob",
+  "gender",
+  "terms_and_condition",
+  "password",
+  "remember_token",
+  "archive",
+  "otp",
+  "otp_time",
+  "created_at",
+  "updated_at",
+  "deleted_at"
+ ],
+ "fields": [
+  {
+   "fieldname": "referral_user_id",
+   "fieldtype": "Data",
+   "label": "Referral User Id"
+  },
+  {
+   "fieldname": "referral_code",
+   "fieldtype": "Data",
+   "label": "Referral Code"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Data",
+   "label": "Image"
+  },
+  {
+   "fieldname": "email_verified_at",
+   "fieldtype": "Data",
+   "label": "Email Verified At"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Data",
+   "label": "Status"
+  },
+  {
+   "fieldname": "dob",
+   "fieldtype": "Data",
+   "label": "DOB"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Data",
+   "label": "Gender"
+  },
+  {
+   "fieldname": "terms_and_condition",
+   "fieldtype": "Data",
+   "label": "Terms and Condition"
+  },
+  {
+   "fieldname": "password",
+   "fieldtype": "Data",
+   "label": "Password"
+  },
+  {
+   "fieldname": "remember_token",
+   "fieldtype": "Data",
+   "label": "Remember Token"
+  },
+  {
+   "fieldname": "archive",
+   "fieldtype": "Data",
+   "label": "Archive"
+  },
+  {
+   "fieldname": "otp",
+   "fieldtype": "Data",
+   "label": "OTP"
+  },
+  {
+   "fieldname": "otp_time",
+   "fieldtype": "Data",
+   "label": "OTP Time"
+  },
+  {
+   "fieldname": "created_at",
+   "fieldtype": "Data",
+   "label": "Created At"
+  },
+  {
+   "fieldname": "updated_at",
+   "fieldtype": "Data",
+   "label": "Updated At"
+  },
+  {
+   "fieldname": "deleted_at",
+   "fieldtype": "Data",
+   "label": "Deleted At"
+  },
+  {
+   "fieldname": "id",
+   "fieldtype": "Data",
+   "label": "ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-11 15:40:45.695700",
+ "modified_by": "Administrator",
+ "module": "Velo General",
+ "name": "Velo Users",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
