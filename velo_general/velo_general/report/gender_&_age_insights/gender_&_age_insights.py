@@ -32,7 +32,7 @@ def execute(filters=None):
                COALESCE(NULLIF(u.gender, ''), 'Other/Unknown') AS gender,
                u.dob     AS dob
         FROM `tabBookings` b
-        INNER JOIN `tabVelo Users` u ON u.name = b.velo_user
+        INNER JOIN `tabVelo Users` u ON u.id = b.velo_user
         WHERE COALESCE(b.status, '') = 'Booked'
           {gender_clause}
     """.format(gender_clause=gender_clause), params, as_dict=True)
